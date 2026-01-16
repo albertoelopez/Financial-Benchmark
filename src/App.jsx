@@ -6,6 +6,8 @@ import OfficialAccuracy from './components/OfficialAccuracy'
 import CodingBenchmarks from './components/CodingBenchmarks'
 import CategoryLeaders from './components/CategoryLeaders'
 import Recommendations from './components/Recommendations'
+import ValidationTests from './components/ValidationTests'
+import ValidationResults from './components/ValidationResults'
 
 function App() {
   return (
@@ -43,6 +45,14 @@ function App() {
 
         <section>
           <CategoryLeaders />
+        </section>
+
+        <section>
+          <ValidationResults />
+        </section>
+
+        <section>
+          <ValidationTests />
         </section>
       </main>
 
